@@ -1,0 +1,14 @@
+# Object files and libraries
+*.o
+*.a
+*.out
+*.exe
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Testers and build folders
+printfTester/
+.sixth/
+.vscode/
